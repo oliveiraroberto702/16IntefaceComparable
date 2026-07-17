@@ -31,8 +31,7 @@ public class Funcionario implements Comparable<Funcionario>{
 
 	@Override
 	public int compareTo(Funcionario o) {
-		// TODO Auto-generated method stub
-		return nome.compareTo(o.getNome());
+		return salario.compareTo(o.getSalario());
 	}
 	
 }
